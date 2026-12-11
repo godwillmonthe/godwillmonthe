@@ -2,7 +2,9 @@
 <!-- Profile Header -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=230&section=header&text=Godwill%20Monthe&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Engineer%20%7C%20Backend%20%26%20DevOps&descAlignY=57&descSize=18" alt="Godwill Monthe"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=230&section=header&text=Godwill%20Monthe&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Engineer%20%7C%20Backend%20and%20DevOps&descAlignY=57&descSize=18" alt="Godwill Monthe"/>
+
 
 <a href="https://github.com/godwillmonthe">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Engineer;Backend+Developer;DevOps+%26+Systems+Administration;Building+Solutions+That+Matter;Design.+Build.+Deploy.+Scale." alt="Typing SVG" />
@@ -136,23 +138,25 @@ developer:
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=godwillmonthe&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=godwillmonthe&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=godwillmonthe&layout=compact&theme=github_dark&hide_border=true&title_color=38BDF8" alt="Most Used Languages"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=godwillmonthe&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 
-<br/>
+  <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=godwillmonthe&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
+  <img width="70%" src="https://streak-stats.demolab.com/?user=godwillmonthe&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
-<br/>
+  <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=godwillmonthe&bg_color=0d1117&color=38bdf8&line=0891b2&point=ffffff&area=true&hide_border=true" alt="Contribution Graph"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=godwillmonthe&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph"/>
 
 </div>
+
 
 ---
 
