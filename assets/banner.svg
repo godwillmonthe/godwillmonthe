@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Godwill Monthe</title><desc id="desc">Software Engineer, Backend and DevOps</desc>
+<defs><linearGradient id="bg"><stop stop-color="#081321"/><stop offset="1" stop-color="#12465b"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#38bdf8" stroke-opacity=".08"/></pattern></defs>
+<rect width="1200" height="300" rx="16" fill="url(#bg)"/><rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+<g fill="none" stroke="#38bdf8" stroke-opacity=".25" stroke-width="2"><path d="M880 0V65L960 145H1200M940 0V40L1020 120H1200M1000 0V20L1080 95H1200M0 220H100L160 280V300"/><circle cx="960" cy="145" r="5"/><circle cx="1020" cy="120" r="5"/></g>
+<rect x="56" y="48" width="4" height="204" rx="2" fill="#38bdf8"/>
+<g font-family="Verdana,Arial,sans-serif"><text x="82" y="78" font-size="15" letter-spacing="4" fill="#7dd3fc">SOFTWARE ENGINEERING / BOTSWANA</text><text x="78" y="151" font-size="62" font-weight="bold" fill="#f1f5f9">Godwill Monthe</text><text x="82" y="195" font-size="25" fill="#bae6fd">Backend Development · DevOps · Systems</text><text x="82" y="244" font-size="17" letter-spacing="2" fill="#94a3b8">DESIGN. BUILD. DEPLOY. SCALE.</text></g>
+<text x="1090" y="250" font-family="monospace" font-size="54" fill="#38bdf8" opacity=".45" text-anchor="middle">&lt;/&gt;</text></svg>
